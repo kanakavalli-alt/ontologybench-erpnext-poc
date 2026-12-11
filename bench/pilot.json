@@ -1,0 +1,54 @@
+{
+ "_comment": "Pilot: 40 questions over 8 units (all questions of each unit). Units chosen for most questions per build, across the three T2 datasets.",
+ "units": [
+  [
+   "bi-bench",
+   "280113507"
+  ],
+  [
+   "bi-bench",
+   "165790004"
+  ],
+  [
+   "bi-bench",
+   "162319649"
+  ],
+  [
+   "bi-bench",
+   "151159190"
+  ],
+  [
+   "bi-bench",
+   "149612320"
+  ],
+  [
+   "fdabench",
+   "regional_sales"
+  ],
+  [
+   "fdabench",
+   "genes"
+  ],
+  [
+   "kramabench",
+   "archeology"
+  ]
+ ],
+ "ao_configs": {
+  "auto_ontology-sonnet": "claude-sonnet",
+  "auto_ontology-gpt": "gpt",
+  "auto_ontology-nvidia": "nvidia"
+ },
+ "t2_conditions": [
+  "none",
+  "pred:auto_ontology-sonnet",
+  "pred:auto_ontology-gpt",
+  "gold"
+ ],
+ "t2_agent": {
+  "method": "claude",
+  "model": "claude",
+  "cli_model": "claude-sonnet-5-5",
+  "effort": "high"
+ }
+}

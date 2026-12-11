@@ -1,0 +1,14 @@
+.env
+*.env
+vendor/
+data/
+runs/**
+!runs/**/
+!runs/T3_heldout_comparison.md
+!runs/t1-official/T1_pilot_8units.md
+!runs/t2/T2_pilot_summary.md
+!runs/t1-t3cmp/T3_T1_before_after.md
+.venv/
+__pycache__/
+secrets.env
+*.log

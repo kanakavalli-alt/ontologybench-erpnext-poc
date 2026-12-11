@@ -1,0 +1,9 @@
+{
+  "configs": [
+    {"label": "claude-claude-refines-auto_ontology-gpt", "mode": "fixed-input", "refiner_method": "claude",
+     "refiner_model": "claude", "base_config": "auto_ontology-gpt", "solver_method": "claude", "solver_model": "claude"},
+    {"label": "claude-claude-refines-auto_ontology-hostedsonnet", "mode": "fixed-input", "refiner_method": "claude",
+     "refiner_model": "claude", "base_config": "auto_ontology-hostedsonnet", "solver_method": "claude",
+     "solver_model": "claude"}
+  ]
+}
