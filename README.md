@@ -31,7 +31,7 @@ Full tables, method notes and caveats: **[RESULTS.md](RESULTS.md)**.
 **T1: Auto Ontology maps columns but misses business meaning.**
 Both Auto Ontology builds score about 0.21–0.29 overall, against 0.95 for gold. Column-to-concept binding is
 reasonable (0.72–0.76). Units and value meanings, metric formulas, hierarchies and business rules all score 0.
-([runs/t1-official/T1_pilot_8units.md](runs/t1-official/T1_pilot_8units.md))
+([runs/t1-official/t1_pilot_8units.md](runs/t1-official/t1_pilot_8units.md))
 
 | Ontology | Overall | S · semantic | M · mapping | O · ontology |
 |---|---:|---:|---:|---:|
@@ -43,7 +43,7 @@ reasonable (0.72–0.76). Units and value meanings, metric formulas, hierarchies
 The Claude-built ontology scored highest (82.5%). That run also used the most input tokens, tool calls and time,
 which points to the agent doing the work by exploring the schema and sampling the data itself. None of the
 differences are significant (p ≥ 0.22), and about a quarter of sessions failed for sandbox reasons unrelated to
-the ontology. ([runs/t2/T2_pilot_summary.md](runs/t2/T2_pilot_summary.md))
+the ontology. ([runs/t2/t2_pilot_summary.md](runs/t2/t2_pilot_summary.md))
 
 | Ontology given to the agent | Accuracy | Input tokens | Tool calls | Time |
 |---|---:|---:|---:|---:|
@@ -56,8 +56,8 @@ the ontology. ([runs/t2/T2_pilot_summary.md](runs/t2/T2_pilot_summary.md))
 After Claude Code repaired the ontologies from 21 feedback questions, the Claude-built ontology's T1 score nearly
 doubled (0.21 → 0.41). Its accuracy fell from 85.7% to 71.4% on the questions it had seen, and from 78.9% to 52.6% on
 the 19 held-out questions. The GPT ontology improved slightly but still trailed having no ontology at all.
-([runs/t1-t3cmp/T3_T1_before_after.md](runs/t1-t3cmp/T3_T1_before_after.md),
-[runs/T3_heldout_comparison.md](runs/T3_heldout_comparison.md))
+([runs/t1-t3cmp/t3_t1_before_after.md](runs/t1-t3cmp/t3_t1_before_after.md),
+[runs/t3_heldout_comparison.md](runs/t3_heldout_comparison.md))
 
 ---
 

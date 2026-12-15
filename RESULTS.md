@@ -29,8 +29,8 @@ T1 score (0 to 1, higher is better).
 
 ## T1: ontology quality against gold
 
-Source: [runs/t1-t3cmp/T3_T1_before_after.md](runs/t1-t3cmp/T3_T1_before_after.md) (originals, repaired and gold scored
-together) and [runs/t1-official/T1_pilot_8units.md](runs/t1-official/T1_pilot_8units.md) (DeepSeek and GLM included).
+Source: [runs/t1-t3cmp/t3_t1_before_after.md](runs/t1-t3cmp/t3_t1_before_after.md) (originals, repaired and gold scored
+together) and [runs/t1-official/t1_pilot_8units.md](runs/t1-official/t1_pilot_8units.md) (DeepSeek and GLM included).
 
 | Ontology | Objective | S | M | O |
 |---|---:|---:|---:|---:|
@@ -67,7 +67,7 @@ Key metrics:
 ## T2: does an ontology help a data agent answer questions?
 
 Agent: Claude Code + Sonnet 5.5, high effort, official sandbox. Source:
-[runs/t2/T2_pilot_summary.md](runs/t2/T2_pilot_summary.md). The p-value is a paired permutation test against "None".
+[runs/t2/t2_pilot_summary.md](runs/t2/t2_pilot_summary.md). The p-value is a paired permutation test against "None".
 
 | Ontology given to the agent | Overall | BI-Bench | FDABench | KramaBench | vs. None | p-value |
 |---|---:|---:|---:|---:|---:|---:|
@@ -94,7 +94,7 @@ questions (official zero-leakage bundle). The 19 held-out questions are never sh
 
 **Repaired T1:** see the T1 tables above (rows marked "repaired").
 
-**Repaired T2** on the same questions. Source: [runs/T3_heldout_comparison.md](runs/T3_heldout_comparison.md).
+**Repaired T2** on the same questions. Source: [runs/t3_heldout_comparison.md](runs/t3_heldout_comparison.md).
 
 | Ontology given to the agent | Feedback questions (21) | Held-out questions (19) | All 40 |
 |---|---:|---:|---:|
@@ -145,11 +145,11 @@ Sessions per condition (12 each):
 
 | Stage | Results | Raw outputs |
 |---|---|---|
-| T1 | [runs/t1-official/T1_pilot_8units.md](runs/t1-official/T1_pilot_8units.md) | `runs/t1-official/runs/<config>/<unit>/eob/` (ontology YAML), `scores-11metrics/` |
-| T2 | [runs/t2/T2_pilot_summary.md](runs/t2/T2_pilot_summary.md) | `runs/t2/<config>/<unit>/` (answers, transcript, audit), `runs/t2/eval.jsonl` |
+| T1 | [runs/t1-official/t1_pilot_8units.md](runs/t1-official/t1_pilot_8units.md) | `runs/t1-official/runs/<config>/<unit>/eob/` (ontology YAML), `scores-11metrics/` |
+| T2 | [runs/t2/t2_pilot_summary.md](runs/t2/t2_pilot_summary.md) | `runs/t2/<config>/<unit>/` (answers, transcript, audit), `runs/t2/eval.jsonl` |
 | T3 repair | [runs/t3.log](runs/t3.log) | `runs/t3-bundle/` (feedback), `runs/t3-v2/` (repair sessions), `runs/t1-t3v2-registry/` (repaired ontologies) |
-| T3, repaired T1 | [runs/t1-t3cmp/T3_T1_before_after.md](runs/t1-t3cmp/T3_T1_before_after.md) | `runs/t3-v2-scores/` (official before/after) |
-| T3, repaired T2 | [runs/T3_heldout_comparison.md](runs/T3_heldout_comparison.md) | `runs/t3-v2-downstream/`, `runs/t3-v2-downstream-scores/` |
+| T3, repaired T1 | [runs/t1-t3cmp/t3_t1_before_after.md](runs/t1-t3cmp/t3_t1_before_after.md) | `runs/t3-v2-scores/` (official before/after) |
+| T3, repaired T2 | [runs/t3_heldout_comparison.md](runs/t3_heldout_comparison.md) | `runs/t3-v2-downstream/`, `runs/t3-v2-downstream-scores/` |
 | Gold ontologies | — | `data/OntologyBench-Data/gold-ontology/<dataset>/<unit>/` |
 
 To show an ontology side by side, open the same unit in gold and in a prediction, for example
